@@ -1,0 +1,5 @@
+{
+    "code-runner.executorMap": {
+        "cpp":"cd $dir && C:\\w64devkit\\bin\\g++.exe $fileName -o $fileNameWithoutExt.exe -lraylib -lopengl32 -lgdi32 -lwinmm && .\\$fileNameWithoutExt.exe"
+    }
+}
